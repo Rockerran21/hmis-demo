@@ -1,0 +1,36 @@
+{
+  "name": "bpkmch-modern-website",
+  "version": "1.0.0",
+  "description": "Modern responsive website for BP Koirala Memorial Cancer Hospital",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=8000 --no-browser",
+    "dev": "npx live-server --port=8000",
+    "build": "echo 'Build process would minify CSS/JS and optimize images'",
+    "test": "echo 'No tests specified yet'",
+    "deploy": "echo 'Deployment script would go here'"
+  },
+  "keywords": [
+    "hospital",
+    "website",
+    "healthcare",
+    "responsive",
+    "modern",
+    "nepal",
+    "cancer-hospital"
+  ],
+  "author": "Hospital Development Team",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bpkmch/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bpkmch/website/issues"
+  },
+  "homepage": "https://bpkmch.gov.np"
+}
